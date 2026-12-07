@@ -83,7 +83,7 @@ I like creating practical projects to sharpen my programming and problem-solving
 ## 🌌 Paradox Orbit
 
 > **Paradox Orbit** is my student project group where I explore and build software projects with a focus on **Web Development**, **Software Development**, and **AI Automation**.
-
+> **I do not understand what I cannot create.**
 <div align="center">
 
 <a href="https://paradoxorbit.infinityfreeapp.com/">
