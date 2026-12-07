@@ -98,9 +98,13 @@ I like creating practical projects to sharpen my programming and problem-solving
 
 <div align="center">
 
+<img width="90%" src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=rathin-1848&theme=tokyonight" />
 
-<img height="170" src="https://github-readme-stats.vercel.app/api?username=rathin-1848&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0f0c29" alt="GitHub stats" />
-<img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=rathin-1848&layout=compact&theme=tokyonight&hide_border=true&bg_color=0f0c29" alt="Top languages" />
+<img width="45%" src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=rathin-1848&theme=tokyonight" />
+
+<img width="45%" src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=rathin-1848&theme=tokyonight" />
+
+<img width="90%" src="https://streak-stats.demolab.com?user=rathin-1848&theme=tokyonight&hide_border=true" />
 
 </div>
 
